@@ -1,0 +1,44 @@
+{
+  "comp_001": [
+    {"period": "2025-FY", "revenue": 100000000, "net_profit": 38000000, "total_assets": 200000000, "net_assets": 120000000, "operating_cashflow": 45000000, "eps": null, "stock_price": null},
+    {"period": "2024-FY", "revenue": 86400000, "net_profit": 36000000, "total_assets": 180000000, "net_assets": 105000000, "operating_cashflow": 40000000, "eps": null, "stock_price": null},
+    {"period": "2023-FY", "revenue": 72000000, "net_profit": 28000000, "total_assets": 160000000, "net_assets": 90000000, "operating_cashflow": 32000000, "eps": null, "stock_price": null},
+    {"period": "2022-FY", "revenue": 58000000, "net_profit": 18000000, "total_assets": 140000000, "net_assets": 75000000, "operating_cashflow": 22000000, "eps": null, "stock_price": null},
+    {"period": "2021-FY", "revenue": 44000000, "net_profit": 12000000, "total_assets": 120000000, "net_assets": 60000000, "operating_cashflow": 16000000, "eps": null, "stock_price": null}
+  ],
+  "comp_002": [
+    {"period": "2025-FY", "revenue": 5500000, "net_profit": 2200000, "total_assets": 8000000, "net_assets": 6000000, "operating_cashflow": 2500000, "eps": null, "stock_price": null},
+    {"period": "2024-FY", "revenue": 5000000, "net_profit": 2000000, "total_assets": 7200000, "net_assets": 5200000, "operating_cashflow": 2300000, "eps": null, "stock_price": null},
+    {"period": "2023-FY", "revenue": 4500000, "net_profit": 1800000, "total_assets": 6500000, "net_assets": 4500000, "operating_cashflow": 2000000, "eps": null, "stock_price": null},
+    {"period": "2022-FY", "revenue": 3800000, "net_profit": 1500000, "total_assets": 5500000, "net_assets": 3800000, "operating_cashflow": 1700000, "eps": null, "stock_price": null},
+    {"period": "2021-FY", "revenue": 2700000, "net_profit": 1100000, "total_assets": 4200000, "net_assets": 2800000, "operating_cashflow": 1200000, "eps": null, "stock_price": null}
+  ],
+  "comp_003": [
+    {"period": "2025-FY", "revenue": 2200000, "net_profit": 420000, "total_assets": 22000000, "net_assets": 5500000, "operating_cashflow": 500000, "eps": null, "stock_price": null},
+    {"period": "2024-FY", "revenue": 2050000, "net_profit": 383000, "total_assets": 20000000, "net_assets": 5000000, "operating_cashflow": 450000, "eps": null, "stock_price": null},
+    {"period": "2023-FY", "revenue": 1800000, "net_profit": 320000, "total_assets": 19000000, "net_assets": 4500000, "operating_cashflow": 380000, "eps": null, "stock_price": null},
+    {"period": "2022-FY", "revenue": 1560000, "net_profit": 260000, "total_assets": 18000000, "net_assets": 4000000, "operating_cashflow": 300000, "eps": null, "stock_price": null},
+    {"period": "2021-FY", "revenue": 1400000, "net_profit": 220000, "total_assets": 17000000, "net_assets": 3500000, "operating_cashflow": 260000, "eps": null, "stock_price": null}
+  ],
+  "comp_004": [
+    {"period": "2025-FY", "revenue": 6000000, "net_profit": 1400000, "total_assets": 5000000, "net_assets": 3500000, "operating_cashflow": 1600000, "eps": null, "stock_price": null},
+    {"period": "2024-FY", "revenue": 5500000, "net_profit": 1200000, "total_assets": 4500000, "net_assets": 3100000, "operating_cashflow": 1400000, "eps": null, "stock_price": null},
+    {"period": "2023-FY", "revenue": 5000000, "net_profit": 1050000, "total_assets": 4000000, "net_assets": 2700000, "operating_cashflow": 1200000, "eps": null, "stock_price": null},
+    {"period": "2022-FY", "revenue": 4200000, "net_profit": 840000, "total_assets": 3500000, "net_assets": 2300000, "operating_cashflow": 950000, "eps": null, "stock_price": null},
+    {"period": "2021-FY", "revenue": 3500000, "net_profit": 700000, "total_assets": 3000000, "net_assets": 1900000, "operating_cashflow": 800000, "eps": null, "stock_price": null}
+  ],
+  "comp_005": [
+    {"period": "2025-FY", "revenue": 12000000, "net_profit": 1800000, "total_assets": 25000000, "net_assets": 15000000, "operating_cashflow": 3000000, "eps": null, "stock_price": null},
+    {"period": "2024-FY", "revenue": 9700000, "net_profit": 1200000, "total_assets": 22000000, "net_assets": 13000000, "operating_cashflow": 2200000, "eps": null, "stock_price": null},
+    {"period": "2023-FY", "revenue": 7500000, "net_profit": 600000, "total_assets": 18000000, "net_assets": 10000000, "operating_cashflow": 1500000, "eps": null, "stock_price": null},
+    {"period": "2022-FY", "revenue": 5500000, "net_profit": 200000, "total_assets": 14000000, "net_assets": 8000000, "operating_cashflow": 800000, "eps": null, "stock_price": null},
+    {"period": "2021-FY", "revenue": 3600000, "net_profit": -200000, "total_assets": 10000000, "net_assets": 6000000, "operating_cashflow": 300000, "eps": null, "stock_price": null}
+  ],
+  "comp_006": [
+    {"period": "2025-FY", "revenue": 25000000, "net_profit": 1500000, "total_assets": 12000000, "net_assets": 5000000, "operating_cashflow": 2000000, "eps": null, "stock_price": null},
+    {"period": "2024-FY", "revenue": 21600000, "net_profit": 1200000, "total_assets": 10000000, "net_assets": 4200000, "operating_cashflow": 1600000, "eps": null, "stock_price": null},
+    {"period": "2023-FY", "revenue": 17000000, "net_profit": 800000, "total_assets": 8000000, "net_assets": 3200000, "operating_cashflow": 1100000, "eps": null, "stock_price": null},
+    {"period": "2022-FY", "revenue": 14000000, "net_profit": 500000, "total_assets": 6000000, "net_assets": 2400000, "operating_cashflow": 700000, "eps": null, "stock_price": null},
+    {"period": "2021-FY", "revenue": 10000000, "net_profit": 300000, "total_assets": 4500000, "net_assets": 1800000, "operating_cashflow": 400000, "eps": null, "stock_price": null}
+  ]
+}

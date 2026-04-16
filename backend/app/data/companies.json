@@ -1,0 +1,56 @@
+[
+  {
+    "company_id": "comp_001",
+    "name": "字节跳动",
+    "industry": "互联网",
+    "founded_year": 2012,
+    "description": "全球领先的内容平台公司，旗下拥有抖音、TikTok、今日头条等产品",
+    "has_financials": true,
+    "has_valuation": false
+  },
+  {
+    "company_id": "comp_002",
+    "name": "米哈游",
+    "industry": "游戏",
+    "founded_year": 2012,
+    "description": "知名游戏开发商，代表作《原神》《崩坏：星穹铁道》",
+    "has_financials": true,
+    "has_valuation": false
+  },
+  {
+    "company_id": "comp_003",
+    "name": "蚂蚁集团",
+    "industry": "金融科技",
+    "founded_year": 2014,
+    "description": "全球领先的数字支付和金融科技平台，运营支付宝",
+    "has_financials": true,
+    "has_valuation": false
+  },
+  {
+    "company_id": "comp_004",
+    "name": "大疆创新",
+    "industry": "智能硬件",
+    "founded_year": 2006,
+    "description": "全球消费级无人机市场领导者，占据约70%市场份额",
+    "has_financials": true,
+    "has_valuation": false
+  },
+  {
+    "company_id": "comp_005",
+    "name": "SpaceX",
+    "industry": "航天",
+    "founded_year": 2002,
+    "description": "全球领先的商业航天公司，开发Falcon火箭和Starlink卫星互联网",
+    "has_financials": true,
+    "has_valuation": false
+  },
+  {
+    "company_id": "comp_006",
+    "name": "Shein",
+    "industry": "电商",
+    "founded_year": 2012,
+    "description": "全球快时尚跨境电商平台，业务覆盖150+国家和地区",
+    "has_financials": true,
+    "has_valuation": false
+  }
+]

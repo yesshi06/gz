@@ -1,0 +1,80 @@
+{
+  "互联网": {
+    "avg_pe": 20.5,
+    "growth_rate": 10.8,
+    "company_count": 45,
+    "pe_distribution": [
+      {"range": "<10", "count": 3},
+      {"range": "10-15", "count": 8},
+      {"range": "15-20", "count": 12},
+      {"range": "20-25", "count": 10},
+      {"range": "25-30", "count": 7},
+      {"range": ">30", "count": 5}
+    ]
+  },
+  "游戏": {
+    "avg_pe": 18.5,
+    "growth_rate": 8.5,
+    "company_count": 28,
+    "pe_distribution": [
+      {"range": "<10", "count": 4},
+      {"range": "10-15", "count": 6},
+      {"range": "15-20", "count": 8},
+      {"range": "20-25", "count": 5},
+      {"range": "25-30", "count": 3},
+      {"range": ">30", "count": 2}
+    ]
+  },
+  "金融科技": {
+    "avg_pe": 12.0,
+    "growth_rate": 6.5,
+    "company_count": 35,
+    "pe_distribution": [
+      {"range": "<10", "count": 10},
+      {"range": "10-15", "count": 12},
+      {"range": "15-20", "count": 8},
+      {"range": "20-25", "count": 3},
+      {"range": "25-30", "count": 1},
+      {"range": ">30", "count": 1}
+    ]
+  },
+  "智能硬件": {
+    "avg_pe": 25.0,
+    "growth_rate": 15.2,
+    "company_count": 32,
+    "pe_distribution": [
+      {"range": "<10", "count": 2},
+      {"range": "10-15", "count": 5},
+      {"range": "15-20", "count": 7},
+      {"range": "20-25", "count": 8},
+      {"range": "25-30", "count": 6},
+      {"range": ">30", "count": 4}
+    ]
+  },
+  "航天": {
+    "avg_pe": 35.0,
+    "growth_rate": 20.5,
+    "company_count": 15,
+    "pe_distribution": [
+      {"range": "<10", "count": 1},
+      {"range": "10-15", "count": 2},
+      {"range": "15-20", "count": 2},
+      {"range": "20-25", "count": 2},
+      {"range": "25-30", "count": 3},
+      {"range": ">30", "count": 5}
+    ]
+  },
+  "电商": {
+    "avg_pe": 15.0,
+    "growth_rate": 12.0,
+    "company_count": 38,
+    "pe_distribution": [
+      {"range": "<10", "count": 8},
+      {"range": "10-15", "count": 12},
+      {"range": "15-20", "count": 9},
+      {"range": "20-25", "count": 5},
+      {"range": "25-30", "count": 2},
+      {"range": ">30", "count": 2}
+    ]
+  }
+}
